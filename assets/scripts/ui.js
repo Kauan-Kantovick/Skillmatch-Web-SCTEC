@@ -136,13 +136,15 @@ export function ExibeCalculoComparacao(arrayResposta) {
   arrayResposta.forEach((resposta) => {
     let CardAtual = document.getElementById(resposta.id);
 
+    // inseri um texto base e depois substitui no final
+
     let texto = document.createElement("p");
 
     texto.textContent = `
   Esta é a sua porcentagem de compatibilidade com a vaga atual: ${resposta.resultado}%
   `;
 
-    CardAtual.appendChild(texto);
+    CardAtual.replaceChildren(texto);
   });
 }
 
