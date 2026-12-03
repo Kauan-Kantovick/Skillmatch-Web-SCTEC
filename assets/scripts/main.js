@@ -12,6 +12,7 @@ import {
   ExibeCalculoComparacao,
   ExibeCalculoCompatibilidade,
   botaoRemover,
+  MudaCorVaga
 } from "./ui.js";
 
 import {
@@ -46,6 +47,7 @@ CandidatoFormulario((candidato) => {
   ExibeCalculoComparacao(resultadoCalculo);
   ExibeCalculoCompatibilidade(resultadoClassificacao);
   ExibeRecomendacaoEstudos(resultadoCalculo);
+  MudaCorVaga(resultadoClassificacao);
 }, Candidato);
 
 // ManipulaCandidato.EsquecerCandidato();
