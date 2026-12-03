@@ -136,8 +136,6 @@ export function ExibeCalculoComparacao(arrayResposta) {
   arrayResposta.forEach((resposta) => {
     let CardAtual = document.getElementById(resposta.id);
 
-    // inseri um texto base e depois substitui no final
-
     let texto = document.createElement("p");
 
     texto.textContent = `
@@ -160,6 +158,30 @@ export function ExibeCalculoCompatibilidade(arrayResposta) {
 
     CardAtual.appendChild(texto);
   });
+}
+
+export function MudaCorVaga(arrayResposta) {
+  arrayResposta.forEach((resposta) => {
+    let CardTexto = document.getElementById(resposta.id);
+    let CardAtual = CardTexto.parentElement;
+
+    if (resposta.classificacao === "Total") {
+      CardAtual.className = '';
+      CardAtual.classList.add("vagaCompTotal");
+    } else if (resposta.classificacao === "Alto") {
+      CardAtual.className = '';
+      CardAtual.classList.add("vagaCompAlta");
+    } else if (resposta.classificacao === "Moderado") {
+      CardAtual.className = '';
+      CardAtual.classList.add("vagaCompMedia");
+    } else if (resposta.classificacao === "Baixo") {
+      CardAtual.className = '';
+      CardAtual.classList.add("vagaCompBaixa");
+    } else if (resposta.classificacao === "Nenhum") {
+      CardAtual.className = '';
+      CardAtual.classList.add("vagaCompNula");
+    }
+  })
 }
 
 export function ExibeRecomendacaoEstudos(arrayResposta) {

@@ -14,7 +14,7 @@
     display: flex;
     justify-content: center;
     margin: 5px;
-    background-color: brown;
+    background-color: rgb(39, 121, 189);
     flex-wrap: wrap;
     align-content: center;
     height: 100px;
