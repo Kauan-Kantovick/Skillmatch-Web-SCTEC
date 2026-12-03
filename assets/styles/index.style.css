@@ -2,13 +2,34 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.tituloPagina {
+    display: flex;
+    justify-content: center;
+}
+
 .texto-vermelho {
     color: red;
     background-color: gray;
 }
 
+.navBar {
+    display: flex;
+    justify-content: space-evenly;
+    height: 20px;
+    gap: 5px;
+}
+
+.formulario {
+    display: flex;
+    gap: 5px;
+}
 .texto-verde {
     color: green;
+}
+
+.rodape {
+    display: flex;
+    justify-content: center;
 }
 
 .card {
