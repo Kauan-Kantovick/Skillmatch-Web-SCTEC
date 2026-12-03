@@ -103,34 +103,58 @@ export function ExibirMensagemErro(mensagem, tema) {
   mensagemJson.classList.add(tema);
 }
 
+
 export async function CriarCardsVaga(vagas) {
   let i = 0;
 
   vagas.forEach((vaga) => {
     let card = document.createElement("div");
-    let texto = document.createElement("p");
 
     card.classList.add("card");
-    texto.classList.add("texto");
 
-    texto.textContent = `
-            Id: ${vaga.getId()} |
-            empresa: ${vaga.getEmpresa()} |
-            cargo: ${vaga.getCargo()} |
-            requisitos: ${vaga.getRequisitos()} |
-            salario: ${vaga.getSalario()} |
-            modeloTrabalho: ${vaga.getModeloTrabalho()} |
-            anosExperiencia: ${vaga.getAnosExperiencia()}
-        `;
+    let id = document.createElement("p");
+    id.textContent = `Id: ${vaga.getId()}`;
 
-    texto.id = i;
+    let empresa = document.createElement("p");
+    empresa.textContent = `Empresa: ${vaga.getEmpresa()}`;
+
+    let cargo = document.createElement("p");
+    cargo.textContent = `Cargo: ${vaga.getCargo()}`;
+
+    let requisitos = document.createElement("p");
+    requisitos.textContent = `Requisitos: ${vaga.getRequisitos()}`;
+
+    let salario = document.createElement("p");
+    salario.textContent = `Salário: ${vaga.getSalario()}`;
+
+    let modeloTrabalho = document.createElement("p");
+    modeloTrabalho.textContent = `Modelo de trabalho: ${vaga.getModeloTrabalho()}`;
+
+    let anosExperiencia = document.createElement("p");
+    anosExperiencia.textContent = `Anos de experiência: ${vaga.getAnosExperiencia()}`;
+
+    let paragrafos = [
+      id,
+      empresa,
+      cargo,
+      requisitos,
+      salario,
+      modeloTrabalho,
+      anosExperiencia
+    ];
+
+    paragrafos.forEach((p) => {
+      p.classList.add("texto");
+      p.id = `${i}`;
+      card.appendChild(p);
+    });
 
     i++;
 
     sessaoCards.appendChild(card);
-    card.appendChild(texto);
   });
 }
+
 
 export function ExibeCalculoComparacao(arrayResposta) {
   arrayResposta.forEach((resposta) => {
@@ -160,30 +184,30 @@ export function ExibeCalculoCompatibilidade(arrayResposta) {
   });
 }
 
-export function MudaCorVaga(arrayResposta) {
-  arrayResposta.forEach((resposta) => {
-    let CardTexto = document.getElementById(resposta.id);
-    let CardAtual = CardTexto.parentElement;
+// export function MudaCorVaga(arrayResposta) {
+//   arrayResposta.forEach((resposta) => {
+//     let CardTexto = document.getElementById(resposta.id);
+//     let CardAtual = CardTexto.parentElement;
 
-    if (resposta.classificacao === "Total") {
-      CardAtual.className = '';
-      CardAtual.classList.add("vagaCompTotal");
-      CardTexto.classList.add("textoPreto");
-    } else if (resposta.classificacao === "Alto") {
-      CardAtual.className = '';
-      CardAtual.classList.add("vagaCompAlta");
-    } else if (resposta.classificacao === "Moderado") {
-      CardAtual.className = '';
-      CardAtual.classList.add("vagaCompMedia");
-    } else if (resposta.classificacao === "Baixo") {
-      CardAtual.className = '';
-      CardAtual.classList.add("vagaCompBaixa");
-    } else if (resposta.classificacao === "Nenhum") {
-      CardAtual.className = '';
-      CardAtual.classList.add("vagaCompNula");
-    }
-  })
-}
+//     if (resposta.classificacao === "Total") {
+//       CardAtual.className = '';
+//       CardAtual.classList.add("vagaCompTotal");
+//       CardTexto.classList.add("textoPreto");
+//     } else if (resposta.classificacao === "Alto") {
+//       CardAtual.className = '';
+//       CardAtual.classList.add("vagaCompAlta");
+//     } else if (resposta.classificacao === "Moderado") {
+//       CardAtual.className = '';
+//       CardAtual.classList.add("vagaCompMedia");
+//     } else if (resposta.classificacao === "Baixo") {
+//       CardAtual.className = '';
+//       CardAtual.classList.add("vagaCompBaixa");
+//     } else if (resposta.classificacao === "Nenhum") {
+//       CardAtual.className = '';
+//       CardAtual.classList.add("vagaCompNula");
+//     }
+//   })
+// }
 
 export function ExibeRecomendacaoEstudos(arrayResposta) {
   arrayResposta.forEach((resposta) => {
