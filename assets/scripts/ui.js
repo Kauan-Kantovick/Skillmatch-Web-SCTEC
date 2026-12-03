@@ -168,6 +168,7 @@ export function MudaCorVaga(arrayResposta) {
     if (resposta.classificacao === "Total") {
       CardAtual.className = '';
       CardAtual.classList.add("vagaCompTotal");
+      CardTexto.classList.add("textoPreto");
     } else if (resposta.classificacao === "Alto") {
       CardAtual.className = '';
       CardAtual.classList.add("vagaCompAlta");
@@ -187,6 +188,8 @@ export function MudaCorVaga(arrayResposta) {
 export function ExibeRecomendacaoEstudos(arrayResposta) {
   arrayResposta.forEach((resposta) => {
 
+    let CardAtual = document.getElementById(resposta.id);
+
     let texto = document.createElement("p");
 
     texto.classList.add("texto-vermelho");
@@ -196,6 +199,6 @@ export function ExibeRecomendacaoEstudos(arrayResposta) {
   ${resposta.recomendacaoEstudos}
   `}`;
 
-    footer.appendChild(texto);
+    CardAtual.appendChild(texto);
   });
 }
