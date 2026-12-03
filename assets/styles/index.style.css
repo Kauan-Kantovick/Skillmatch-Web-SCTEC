@@ -4,6 +4,7 @@
 
 .texto-vermelho {
     color: red;
+    background-color: gray;
 }
 
 .texto-verde {
@@ -26,9 +27,12 @@
     color: white;
 }
 
+.textoPreto {
+    color: black;
+}
+
 .vagaCompTotal {
     background-color: gold;
-    color: black;
 }
 
 .vagaCompAlta {
