@@ -34,12 +34,7 @@ footer {
     font-size: larger;
 }
 
-/* TODO adicionar o seguinte trecho de código para resolução de cll para o fieldset:
-    flex-direction: column;
-    align-items: center;
-*/
-
-/* TODO Trabalhar o fieldset, cards e título */
+/* TODO Trabalhar o cards e título */
 
 .tituloPagina {
     display: flex;
@@ -68,6 +63,16 @@ footer {
     padding: 5px;
     border-radius: 5px;
 }
+
+@media (max-width: 425px) {
+    .formulario{
+        display: flex;
+        align-items: stretch;
+        align-content: center;
+        flex-direction: column;
+    }
+}
+
 .texto-verde {
     color: green;
 }
