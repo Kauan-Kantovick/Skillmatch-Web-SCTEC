@@ -15,14 +15,31 @@ main {
 
 footer {
     margin: 5px;
+    display: flex;
+    justify-content: center;
 }
 
-/* TODO adicionar o seguinte trecho de código para resolução de cll:
+.rodape {
+    display: flex;
+    margin: 5px;
+    bottom: 0;
+    position: fixed;
+    width: 99.5%;
+    height: 7%;
+    justify-content: center;
+    background: gray;
+    border: 2px solid black;
+    color: white;
+    align-items: center;
+    font-size: larger;
+}
+
+/* TODO adicionar o seguinte trecho de código para resolução de cll para o fieldset:
     flex-direction: column;
     align-items: center;
 */
 
-/* TODO Trabalhar o fieldset, cards, footer e título */
+/* TODO Trabalhar o fieldset, cards e título */
 
 .tituloPagina {
     display: flex;
@@ -53,11 +70,6 @@ footer {
 }
 .texto-verde {
     color: green;
-}
-
-.rodape {
-    display: flex;
-    justify-content: center;
 }
 
 .sessaoCards {

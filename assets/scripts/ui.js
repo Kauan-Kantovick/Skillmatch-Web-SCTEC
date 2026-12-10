@@ -10,8 +10,6 @@ export const mensagemJson = document.getElementById("mensagemJson");
 
 export const sessaoCards = document.getElementById("sessaoVagas");
 
-export const footer = document.getElementById("rodape");
-
 export const botaoRemover = document.getElementById("btnRemover")
 
 // - Função CandidatoFormulario
