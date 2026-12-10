@@ -1,48 +1,126 @@
 * {
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.Texto-vermelho {
+header {
+    margin: 5px;
+}
+
+main {
+    margin: 5px;
+}
+
+footer {
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.rodape {
+    display: flex;
+    margin: 5px;
+    bottom: 0;
+    position: fixed;
+    width: 99.5%;
+    height: 7%;
+    justify-content: center;
+    background: gray;
+    border: 2px solid black;
+    color: white;
+    align-items: center;
+    font-size: larger;
+}
+
+/* TODO Trabalhar o cards e título */
+
+.tituloPagina {
+    display: flex;
+    justify-content: center;
+}
+
+.texto-vermelho {
     color: red;
+    background-color: gray;
 }
 
-.Texto-verde {
+.navBar {
+    display: flex;
+    justify-content: space-evenly;
+    height: 20px;
+    gap: 5px;
+}
+
+.formulario {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    min-height: 50px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+@media (max-width: 425px) {
+    .formulario{
+        display: flex;
+        align-items: stretch;
+        align-content: center;
+        flex-direction: column;
+    }
+}
+
+.texto-verde {
     color: green;
 }
 
-.Card {
+.sessaoCards {
     display: flex;
-    justify-content: center;
-    margin: 5px;
-    background-color: brown;
     flex-wrap: wrap;
-    align-content: center;
-    height: 100px;
-    width: 100%;
-    gap: 0, 30px;
+    justify-content: center;
 }
 
-.Texto {
+.card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 5px;
+    background-color: gray;
+    align-content: center;
+    height: 600px;
+    width: 300px;
+    padding: 10px;
+    border: 2.5px solid black;
+    border-radius: 15px;
+}
+
+.texto {
     color: white;
 }
 
-.VagaCompTotal {
-    background-color: gold;
+.textoPreto {
     color: black;
 }
 
-.VagaCompAlta {
+.vagaCompTotal {
+    background-color: gold;
+}
+
+.vagaCompAlta {
     background-color: green;
 }
 
-.VagaCompMedia {
+.vagaCompMedia {
     background-color: orangered;
 }
 
-.VagaCompBaixa {
+.vagaCompBaixa {
     background-color: red;
 }
 
-.VagaCompNula {
+.vagaCompNula {
     background-color: black;
 }
